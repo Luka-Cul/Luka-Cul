@@ -30,7 +30,7 @@ Backed by an **Erasmus+ exchange in Barcelona** (Networks & SysAdmin focus), **3
 ---
 
 ### 🚀 Featured Project
-- **[Multi-Protocol Cloud VPN & Network Security Lab](#)** — Deployed an isolated Azure VNet with a Windows VPN gateway (SoftEther + SecureNAT) and private Ubuntu servers behind NSG rules. Tested and compared **SSL-VPN, OpenVPN, and L2TP/IPsec** using Wireshark, `tcpdump`, `nmap`, and `traceroute`.
+- **[Azure Multi-Protocol VPN & Network Lab](https://github.com/Luka-Cul/azure-vpn-network-security-lab)** — Deployed an isolated Azure VNet with a Windows VPN gateway (SoftEther + SecureNAT) and private Ubuntu servers behind NSG rules. Tested and compared **SSL-VPN, OpenVPN, and L2TP/IPsec** using Wireshark, `tcpdump`, `nmap`, and `traceroute`.
 
 ---
 
