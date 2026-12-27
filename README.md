@@ -30,7 +30,7 @@ Backed by an **Erasmus+ exchange in Barcelona** (Networks & SysAdmin focus), **3
 
 ### Featured Project
 
-**[Azure Multi-Protocol VPN & Network Lab](https://github.com/Luka-Cul/YOUR-REPO-NAME)**  
+**[Azure Multi-Protocol VPN & Network Lab](https://github.com/Luka-Cul/azure-multi-protocol-vpn-lab)**
 An isolated Azure VNet with a Windows VPN gateway (SoftEther + SecureNAT) and two private Ubuntu servers behind NSG rules. I compared **SSL-VPN, OpenVPN, and L2TP/IPsec** with Wireshark, `tcpdump`, `nmap`, and `traceroute`, and confirmed that SecureNAT hides the VPN client's address from the internal servers.
 
 ---
@@ -44,4 +44,4 @@ Alongside my systems and security work, I've spent **3+ years** building and mai
 ### Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luka-culina)
-[![Upwork](https://img.shields.io/badge/Upwork-6FDA44?style=flat-square&logo=upwork&logoColor=white)](YOUR-UPWORK-PROFILE-URL)
+[![Upwork](https://img.shields.io/badge/Upwork-6FDA44?style=flat-square&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01add11a8eb670b100)
