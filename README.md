@@ -1,18 +1,17 @@
-# Hi, I'm Luka Culina 👋
+# Hi, I'm Luka Culina
 
 **Computer Science student** at the University of Split focusing on **System Administration, Networking, and Cyber Security**.  
 Backed by an **Erasmus+ exchange in Barcelona** (Networks & SysAdmin focus), **3+ years of client-facing web development**, and active volunteering with **ESN Split (IT Manager)** and **HGSS (Croatian mountain rescue service)**.
 
 ---
 
-### 🛠️ Tech Stack & Tools
+### Tech Stack & Tools
 
 **Systems & Cloud**  
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
 ![Kali](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
 ![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
 **Networking & Security**  
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
@@ -29,17 +28,20 @@ Backed by an **Erasmus+ exchange in Barcelona** (Networks & SysAdmin focus), **3
 
 ---
 
-### 🚀 Featured Project
-- **[Azure Multi-Protocol VPN & Network Lab](https://github.com/Luka-Cul/azure-vpn-network-security-lab)** — Deployed an isolated Azure VNet with a Windows VPN gateway (SoftEther + SecureNAT) and private Ubuntu servers behind NSG rules. Tested and compared **SSL-VPN, OpenVPN, and L2TP/IPsec** using Wireshark, `tcpdump`, `nmap`, and `traceroute`.
+### Featured Project
+
+**[Azure Multi-Protocol VPN & Network Lab](https://github.com/Luka-Cul/YOUR-REPO-NAME)**  
+An isolated Azure VNet with a Windows VPN gateway (SoftEther + SecureNAT) and two private Ubuntu servers behind NSG rules. I compared **SSL-VPN, OpenVPN, and L2TP/IPsec** with Wireshark, `tcpdump`, `nmap`, and `traceroute`, and confirmed that SecureNAT hides the VPN client's address from the internal servers.
 
 ---
 
-### 💼 Web Development & Client Work
-Alongside my systems & security work, I've spent **3+ years** building and maintaining **110+ production websites** (Wix Studio, Velo/JS, DNS/SSL setups, API & payment integrations, and SEO) as an agency specialist and **Top Rated freelancer on Upwork**.
+### Web Development & Client Work
+
+Alongside my systems and security work, I've spent **3+ years** building and maintaining **110+ production websites** (Wix Studio, Velo/JS, DNS/SSL setups, API and payment integrations, and SEO) as an agency specialist and **Top Rated freelancer on Upwork**.
 
 ---
 
-### 📫 Connect
+### Connect
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luka-culina)
-[![Upwork](https://img.shields.io/badge/Upwork-6FDA44?style=flat-square&logo=upwork&logoColor=white)](https://www.upwork.com/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:culina.luka0@gmail.com)
+[![Upwork](https://img.shields.io/badge/Upwork-6FDA44?style=flat-square&logo=upwork&logoColor=white)](YOUR-UPWORK-PROFILE-URL)
